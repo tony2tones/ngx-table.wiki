@@ -1,0 +1,1 @@
+This repo is to assist with creating a ngx data table with conditional rendering
